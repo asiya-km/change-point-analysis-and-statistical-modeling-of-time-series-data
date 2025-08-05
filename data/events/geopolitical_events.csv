@@ -1,0 +1,11 @@
+Date,Event,Category,Region,Impact_Score,Description
+1990-08-02,Iraq invades Kuwait,Military Conflict,Middle East,9,Iraqi invasion of Kuwait led to Gulf War and oil supply disruptions
+2001-09-11,9/11 Terrorist Attacks,Terrorism,United States,8,Terrorist attacks on World Trade Center and Pentagon
+2008-09-15,Lehman Brothers Bankruptcy,Financial Crisis,Global,9,Global financial crisis leading to economic recession
+2014-06-01,Shale Oil Boom,Technology,United States,7,Rapid increase in US shale oil production
+2016-11-30,OPEC Production Cut Agreement,OPEC Policy,Global,6,OPEC and non-OPEC countries agree to production cuts
+2020-03-11,COVID-19 Pandemic Declaration,Health Crisis,Global,9,WHO declares COVID-19 as global pandemic
+2022-02-24,Russia-Ukraine Conflict,Military Conflict,Europe,8,Russian invasion of Ukraine affecting energy markets
+2019-09-14,Saudi Arabia Oil Facility Attack,Infrastructure,Middle East,7,Drone attacks on Saudi oil facilities
+2015-07-14,Iran Nuclear Deal,Diplomatic,Middle East,5,Joint Comprehensive Plan of Action signed
+2018-05-08,US Withdrawal from Iran Deal,Diplomatic,Middle East,6,US withdraws from Iran nuclear deal
